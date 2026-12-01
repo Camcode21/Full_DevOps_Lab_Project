@@ -8,7 +8,7 @@ import { connectToDb } from './db/mongo.js'
 
 const PORT = process.env.PORT || 3000
 
-async function start() {
+async function start () {
   await connectToDb()
 
   app.listen(PORT, () => {

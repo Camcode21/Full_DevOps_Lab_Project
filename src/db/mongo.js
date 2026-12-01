@@ -3,7 +3,7 @@ import { MongoClient } from 'mongodb'
 
 let db
 
-export async function connectToDb() {
+export async function connectToDb () {
   const uri = process.env.MONGO_URI
 
   if (!uri) {
@@ -16,6 +16,6 @@ export async function connectToDb() {
   console.log(`Connected to MongoDB: ${db.databaseName}`)
 }
 
-export function getDb() {
+export function getDb () {
   return db
 }
